@@ -1,0 +1,1130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Laundry Bersih Bu Sari — Laundry kiloan & satuan terpercaya di Klojen, Malang. Antar jemput gratis, selesai 1 hari, harga mulai Rp 6.000/kg. Buka setiap hari.">
+<meta name="keywords" content="laundry klojen malang, laundry kiloan malang, laundry antar jemput malang, cuci setrika malang">
+<title>Laundry Bersih Bu Sari — Klojen, Malang</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream: #FAF7F2;
+    --warm: #F5EFE4;
+    --brown: #3D2B1F;
+    --brown-mid: #6B4C3B;
+    --accent: #C8873A;
+    --accent-light: #F0C080;
+    --green: #2D5A3D;
+    --green-light: #E8F0EB;
+    --white: #FFFFFF;
+    --text: #2A1F17;
+    --text-muted: #8B7355;
+    --border: #E8DDD0;
+    --wa-green: #25D366;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    overflow-x: hidden;
+  }
+
+  /* ── TOPBAR ── */
+  .topbar {
+    background: var(--brown);
+    color: var(--accent-light);
+    text-align: center;
+    padding: 8px 16px;
+    font-size: 13px;
+    letter-spacing: 0.02em;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(250,247,242,0.95);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    padding: 14px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .nav-brand {
+    font-family: 'Instrument Serif', serif;
+    font-size: 20px;
+    color: var(--brown);
+  }
+
+  .nav-brand span {
+    color: var(--accent);
+  }
+
+  .nav-wa {
+    background: var(--wa-green);
+    color: white;
+    border: none;
+    padding: 9px 18px;
+    border-radius: 100px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  .nav-wa:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 16px rgba(37,211,102,0.35);
+  }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 92vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 0;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 24px 40px;
+  }
+
+  .hero-left { padding-right: 48px; }
+
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--green-light);
+    color: var(--green);
+    font-size: 12px;
+    font-weight: 600;
+    padding: 6px 14px;
+    border-radius: 100px;
+    margin-bottom: 24px;
+    letter-spacing: 0.04em;
+  }
+
+  .hero-badge::before {
+    content: '';
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: var(--green);
+    animation: pulse 2s infinite;
+  }
+
+  @keyframes pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.5; transform: scale(1.3); }
+  }
+
+  .hero-title {
+    font-family: 'Instrument Serif', serif;
+    font-size: clamp(38px, 5vw, 58px);
+    line-height: 1.1;
+    color: var(--brown);
+    margin-bottom: 8px;
+  }
+
+  .hero-title em {
+    color: var(--accent);
+    font-style: italic;
+  }
+
+  .hero-sub {
+    font-size: 17px;
+    color: var(--text-muted);
+    line-height: 1.6;
+    margin-bottom: 32px;
+    font-weight: 300;
+  }
+
+  .hero-ctas {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 36px;
+  }
+
+  .btn-wa-main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: var(--wa-green);
+    color: white;
+    text-decoration: none;
+    padding: 16px 28px;
+    border-radius: 14px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 4px 20px rgba(37,211,102,0.3);
+  }
+
+  .btn-wa-main:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 28px rgba(37,211,102,0.4);
+  }
+
+  .btn-wa-main svg { flex-shrink: 0; }
+
+  .btn-call {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background: transparent;
+    color: var(--brown);
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 14px;
+    font-size: 15px;
+    font-weight: 500;
+    border: 1.5px solid var(--border);
+    transition: border-color 0.2s, background 0.2s;
+  }
+
+  .btn-call:hover {
+    border-color: var(--accent);
+    background: var(--warm);
+  }
+
+  .hero-trust {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+
+  .trust-stars {
+    color: #F59E0B;
+    font-size: 15px;
+    letter-spacing: 1px;
+  }
+
+  .hero-right {
+    position: relative;
+  }
+
+  .hero-img-wrap {
+    border-radius: 24px;
+    overflow: hidden;
+    aspect-ratio: 4/5;
+    background: var(--warm);
+    position: relative;
+  }
+
+  .hero-img-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background: linear-gradient(145deg, #F5EFE4 0%, #EAD9C4 100%);
+  }
+
+  .hero-img-placeholder .icon {
+    font-size: 72px;
+    opacity: 0.6;
+  }
+
+  .hero-img-placeholder p {
+    font-size: 13px;
+    color: var(--text-muted);
+    font-style: italic;
+  }
+
+  .hero-badge-float {
+    position: absolute;
+    bottom: -16px;
+    left: -20px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 12px 18px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.08);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .badge-icon { font-size: 28px; }
+
+  .badge-text .num {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--brown);
+    line-height: 1;
+  }
+
+  .badge-text .lbl {
+    font-size: 11px;
+    color: var(--text-muted);
+    margin-top: 2px;
+  }
+
+  .hero-badge-float2 {
+    position: absolute;
+    top: 20px;
+    right: -16px;
+    background: var(--accent);
+    color: white;
+    border-radius: 14px;
+    padding: 10px 16px;
+    font-size: 12px;
+    font-weight: 600;
+    box-shadow: 0 4px 16px rgba(200,135,58,0.4);
+    line-height: 1.4;
+    text-align: center;
+  }
+
+  /* ── STATS STRIP ── */
+  .stats-strip {
+    background: var(--brown);
+    color: var(--cream);
+    padding: 28px 24px;
+  }
+
+  .stats-inner {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+  }
+
+  .stat-item {
+    text-align: center;
+    padding: 0 16px;
+    border-right: 1px solid rgba(255,255,255,0.1);
+  }
+
+  .stat-item:last-child { border-right: none; }
+
+  .stat-num {
+    font-family: 'Instrument Serif', serif;
+    font-size: 32px;
+    color: var(--accent-light);
+    line-height: 1;
+    margin-bottom: 4px;
+  }
+
+  .stat-lbl {
+    font-size: 12px;
+    color: rgba(255,255,255,0.6);
+    letter-spacing: 0.03em;
+  }
+
+  /* ── SECTION BASE ── */
+  section { padding: 72px 24px; }
+
+  .section-inner { max-width: 1000px; margin: 0 auto; }
+
+  .section-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 10px;
+  }
+
+  .section-title {
+    font-family: 'Instrument Serif', serif;
+    font-size: clamp(28px, 4vw, 40px);
+    color: var(--brown);
+    line-height: 1.2;
+    margin-bottom: 16px;
+  }
+
+  .section-desc {
+    font-size: 16px;
+    color: var(--text-muted);
+    line-height: 1.7;
+    max-width: 560px;
+    font-weight: 300;
+  }
+
+  /* ── KEUNGGULAN ── */
+  .keunggulan { background: var(--white); }
+
+  .keunggulan-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin-top: 40px;
+  }
+
+  .kard {
+    background: var(--cream);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 28px;
+    transition: transform 0.2s, box-shadow 0.2s;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .kard::after {
+    content: '';
+    position: absolute;
+    bottom: 0; right: 0;
+    width: 80px; height: 80px;
+    border-radius: 50%;
+    background: var(--accent-light);
+    opacity: 0.12;
+    transform: translate(30px, 30px);
+  }
+
+  .kard:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 40px rgba(61,43,31,0.08);
+  }
+
+  .kard-icon {
+    font-size: 36px;
+    margin-bottom: 16px;
+    display: block;
+  }
+
+  .kard-title {
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--brown);
+    margin-bottom: 8px;
+  }
+
+  .kard-desc {
+    font-size: 14px;
+    color: var(--text-muted);
+    line-height: 1.65;
+  }
+
+  /* ── LAYANAN ── */
+  .layanan { background: var(--cream); }
+
+  .layanan-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-top: 40px;
+  }
+
+  .layanan-kard {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 24px;
+    position: relative;
+    transition: transform 0.2s;
+  }
+
+  .layanan-kard:hover { transform: translateY(-2px); }
+
+  .layanan-kard.featured {
+    background: var(--brown);
+    border-color: var(--brown);
+    color: white;
+  }
+
+  .featured-tag {
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--accent);
+    color: white;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 3px 12px;
+    border-radius: 100px;
+    letter-spacing: 0.06em;
+    white-space: nowrap;
+  }
+
+  .layanan-icon { font-size: 32px; margin-bottom: 14px; }
+
+  .layanan-name {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 6px;
+  }
+
+  .layanan-kard.featured .layanan-name { color: var(--cream); }
+
+  .layanan-desc {
+    font-size: 13px;
+    color: var(--text-muted);
+    line-height: 1.6;
+    margin-bottom: 16px;
+  }
+
+  .layanan-kard.featured .layanan-desc { color: rgba(255,255,255,0.65); }
+
+  .layanan-price {
+    font-family: 'Instrument Serif', serif;
+    font-size: 26px;
+    color: var(--brown);
+    line-height: 1;
+  }
+
+  .layanan-price span {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    color: var(--text-muted);
+    font-weight: 400;
+  }
+
+  .layanan-kard.featured .layanan-price { color: var(--accent-light); }
+  .layanan-kard.featured .layanan-price span { color: rgba(255,255,255,0.5); }
+
+  .layanan-divider {
+    height: 1px;
+    background: var(--border);
+    margin: 16px 0;
+  }
+
+  .layanan-kard.featured .layanan-divider { background: rgba(255,255,255,0.15); }
+
+  .layanan-list { list-style: none; }
+
+  .layanan-list li {
+    font-size: 13px;
+    color: var(--text-muted);
+    padding: 4px 0;
+    padding-left: 18px;
+    position: relative;
+  }
+
+  .layanan-kard.featured .layanan-list li { color: rgba(255,255,255,0.7); }
+
+  .layanan-list li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: var(--green);
+    font-weight: 700;
+  }
+
+  .layanan-kard.featured .layanan-list li::before { color: var(--accent-light); }
+
+  /* ── TESTIMONI ── */
+  .testimoni { background: var(--warm); }
+
+  .testi-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-top: 40px;
+  }
+
+  .testi-kard {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 24px;
+  }
+
+  .testi-stars { color: #F59E0B; font-size: 16px; margin-bottom: 12px; }
+
+  .testi-text {
+    font-size: 14px;
+    color: var(--text);
+    line-height: 1.7;
+    margin-bottom: 16px;
+    font-style: italic;
+  }
+
+  .testi-footer { display: flex; align-items: center; gap: 10px; }
+
+  .testi-avatar {
+    width: 36px; height: 36px;
+    border-radius: 50%;
+    background: var(--warm);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    flex-shrink: 0;
+  }
+
+  .testi-name {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--brown);
+  }
+
+  .testi-via {
+    font-size: 11px;
+    color: var(--text-muted);
+    margin-top: 1px;
+  }
+
+  /* ── LOKASI ── */
+  .lokasi { background: var(--white); }
+
+  .lokasi-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    margin-top: 40px;
+    align-items: start;
+  }
+
+  .maps-wrap {
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    height: 320px;
+    background: var(--warm);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+    color: var(--text-muted);
+    font-size: 14px;
+  }
+
+  .maps-wrap .maps-icon { font-size: 40px; }
+
+  .info-list { display: flex; flex-direction: column; gap: 16px; }
+
+  .info-item {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    padding: 16px;
+    background: var(--cream);
+    border-radius: 14px;
+    border: 1px solid var(--border);
+  }
+
+  .info-icon {
+    font-size: 22px;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+
+  .info-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 3px;
+  }
+
+  .info-val {
+    font-size: 14px;
+    color: var(--text);
+    line-height: 1.5;
+  }
+
+  .jam-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px 16px;
+    margin-top: 4px;
+  }
+
+  .jam-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+  }
+
+  .jam-row .hari { color: var(--text-muted); }
+  .jam-row .waktu { color: var(--text); font-weight: 500; }
+  .jam-row .open { color: var(--green); font-weight: 600; }
+
+  /* ── CTA BOTTOM ── */
+  .cta-bottom {
+    background: var(--brown);
+    padding: 80px 24px;
+    text-align: center;
+  }
+
+  .cta-inner { max-width: 560px; margin: 0 auto; }
+
+  .cta-title {
+    font-family: 'Instrument Serif', serif;
+    font-size: clamp(30px, 5vw, 46px);
+    color: var(--cream);
+    line-height: 1.2;
+    margin-bottom: 16px;
+  }
+
+  .cta-title em { color: var(--accent-light); font-style: italic; }
+
+  .cta-desc {
+    font-size: 16px;
+    color: rgba(255,255,255,0.6);
+    margin-bottom: 36px;
+    line-height: 1.6;
+  }
+
+  .btn-wa-big {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background: var(--wa-green);
+    color: white;
+    text-decoration: none;
+    padding: 18px 36px;
+    border-radius: 16px;
+    font-size: 17px;
+    font-weight: 700;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 6px 28px rgba(37,211,102,0.35);
+  }
+
+  .btn-wa-big:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 36px rgba(37,211,102,0.5);
+  }
+
+  .cta-note {
+    margin-top: 16px;
+    font-size: 13px;
+    color: rgba(255,255,255,0.4);
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    background: #2A1F17;
+    color: rgba(255,255,255,0.5);
+    text-align: center;
+    padding: 24px;
+    font-size: 12px;
+    line-height: 1.8;
+  }
+
+  footer strong { color: rgba(255,255,255,0.8); }
+
+  /* ── FLOATING WA ── */
+  .float-wa {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 999;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--wa-green);
+    color: white;
+    text-decoration: none;
+    padding: 14px 20px;
+    border-radius: 100px;
+    font-size: 14px;
+    font-weight: 700;
+    box-shadow: 0 6px 28px rgba(37,211,102,0.5);
+    transition: transform 0.2s, box-shadow 0.2s;
+    animation: floatIn 0.6s 1s both ease-out;
+  }
+
+  @keyframes floatIn {
+    from { transform: translateY(80px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+  }
+
+  .float-wa:hover {
+    transform: translateY(-3px) scale(1.03);
+    box-shadow: 0 12px 36px rgba(37,211,102,0.6);
+  }
+
+  .float-wa .dot {
+    width: 8px; height: 8px;
+    background: white;
+    border-radius: 50%;
+    animation: pulse 2s infinite;
+    flex-shrink: 0;
+  }
+
+  /* ── FADE IN ── */
+  .fade-up {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+
+  .fade-up.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 768px) {
+    .hero {
+      grid-template-columns: 1fr;
+      padding: 32px 20px 48px;
+      min-height: auto;
+      gap: 40px;
+    }
+    .hero-left { padding-right: 0; }
+    .hero-right { order: -1; }
+    .hero-img-wrap { aspect-ratio: 16/9; }
+    .hero-badge-float { bottom: -12px; left: 12px; }
+    .hero-badge-float2 { top: 12px; right: 12px; }
+
+    .stats-inner { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .stat-item { border-right: none; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 16px; }
+    .stat-item:nth-child(2n) { border-bottom: 1px solid rgba(255,255,255,0.1); }
+    .stat-item:last-child, .stat-item:nth-last-child(2) { border-bottom: none; }
+
+    .keunggulan-grid { grid-template-columns: 1fr; }
+    .layanan-grid { grid-template-columns: 1fr; }
+    .testi-grid { grid-template-columns: 1fr; }
+    .lokasi-grid { grid-template-columns: 1fr; }
+
+    .float-wa .label { display: none; }
+    .float-wa { padding: 16px; border-radius: 50%; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Topbar -->
+<div class="topbar">
+  🎉 Promo bulan ini: Gratis antar jemput untuk order pertama · Berlaku s/d 31 Maret
+</div>
+
+<!-- Nav -->
+<nav>
+  <div class="nav-brand">Laundry <span>Bersih</span></div>
+  <a href="https://wa.me/6281234567890?text=Halo%20Bu%20Sari%2C%20saya%20mau%20order%20laundry" class="nav-wa" target="_blank">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.555 4.12 1.524 5.855L.057 23.857a.75.75 0 0 0 .922.937l6.185-1.62A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.693 9.693 0 0 1-4.953-1.357l-.355-.212-3.674.963.981-3.584-.232-.368A9.694 9.694 0 0 1 2.25 12c0-5.376 4.374-9.75 9.75-9.75S21.75 6.624 21.75 12 17.376 21.75 12 21.75z"/></svg>
+    Chat WA
+  </a>
+</nav>
+
+<!-- Hero -->
+<div class="hero">
+  <div class="hero-left fade-up">
+    <div class="hero-badge">BUKA SETIAP HARI · KLOJEN, MALANG</div>
+    <h1 class="hero-title">
+      Laundry <em>Bersih</em><br>& Wangi, Siap<br>Antar Jemput
+    </h1>
+    <p class="hero-sub">
+      Laundry kiloan & satuan terpercaya di Klojen sejak 2015.
+      Bersih sempurna, wangi tahan lama, harga yang tidak bikin pusing.
+    </p>
+    <div class="hero-ctas">
+      <a href="https://wa.me/6281234567890?text=Halo%20Bu%20Sari%2C%20saya%20mau%20order%20laundry%20nih" class="btn-wa-main" target="_blank">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.555 4.12 1.524 5.855L.057 23.857a.75.75 0 0 0 .922.937l6.185-1.62A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.693 9.693 0 0 1-4.953-1.357l-.355-.212-3.674.963.981-3.584-.232-.368A9.694 9.694 0 0 1 2.25 12c0-5.376 4.374-9.75 9.75-9.75S21.75 6.624 21.75 12 17.376 21.75 12 21.75z"/></svg>
+        Order via WhatsApp Sekarang
+      </a>
+      <a href="tel:+6281234567890" class="btn-call">
+        📞 &nbsp;0812-3456-7890
+      </a>
+    </div>
+    <div class="hero-trust">
+      <div class="trust-stars">★★★★★</div>
+      <span><strong>4.8</strong> dari 5 · 127 ulasan Google</span>
+    </div>
+  </div>
+
+  <div class="hero-right fade-up" style="transition-delay: 0.15s;">
+    <div class="hero-img-wrap">
+      <div class="hero-img-placeholder">
+        <span class="icon">👕</span>
+        <p>Foto laundry Bu Sari</p>
+      </div>
+    </div>
+    <div class="hero-badge-float">
+      <div class="badge-icon">🏆</div>
+      <div class="badge-text">
+        <div class="num">9+ Tahun</div>
+        <div class="lbl">Melayani Klojen</div>
+      </div>
+    </div>
+    <div class="hero-badge-float2">
+      Selesai<br><strong>1 Hari</strong>
+    </div>
+  </div>
+</div>
+
+<!-- Stats Strip -->
+<div class="stats-strip">
+  <div class="stats-inner">
+    <div class="stat-item fade-up">
+      <div class="stat-num">500+</div>
+      <div class="stat-lbl">Pelanggan setia</div>
+    </div>
+    <div class="stat-item fade-up" style="transition-delay:.1s">
+      <div class="stat-num">4.8★</div>
+      <div class="stat-lbl">Rating Google Maps</div>
+    </div>
+    <div class="stat-item fade-up" style="transition-delay:.2s">
+      <div class="stat-num">1 Hari</div>
+      <div class="stat-lbl">Garansi selesai</div>
+    </div>
+    <div class="stat-item fade-up" style="transition-delay:.3s">
+      <div class="stat-num">2 km</div>
+      <div class="stat-lbl">Antar jemput gratis</div>
+    </div>
+  </div>
+</div>
+
+<!-- Keunggulan -->
+<section class="keunggulan">
+  <div class="section-inner">
+    <p class="section-label fade-up">Kenapa Pilih Kami</p>
+    <h2 class="section-title fade-up">Bukan sekadar bersih —<br>tapi benar-benar <em style="color:var(--accent);font-style:italic;">terawat</em></h2>
+    <p class="section-desc fade-up">Kami pisahkan cucian tiap pelanggan, pakai detergen premium, dan setrika sampai rapi. Baju favorit kamu aman di tangan kami.</p>
+
+    <div class="keunggulan-grid">
+      <div class="kard fade-up">
+        <span class="kard-icon">🚗</span>
+        <div class="kard-title">Antar Jemput Gratis</div>
+        <div class="kard-desc">Radius 2 km dari Jl. Semeru. Jadwalkan via WA, kami yang datang ke rumah kamu.</div>
+      </div>
+      <div class="kard fade-up" style="transition-delay:.1s">
+        <span class="kard-icon">⚡</span>
+        <div class="kard-title">Selesai dalam 1 Hari</div>
+        <div class="kard-desc">Antar pagi, ambil sore hari yang sama. Express tersedia untuk kebutuhan mendadak.</div>
+      </div>
+      <div class="kard fade-up" style="transition-delay:.2s">
+        <span class="kard-icon">👔</span>
+        <div class="kard-title">Cucian Dipisah Per Pelanggan</div>
+        <div class="kard-desc">Tidak dicampur dengan cucian orang lain. Setiap order punya bag label sendiri.</div>
+      </div>
+      <div class="kard fade-up" style="transition-delay:.3s">
+        <span class="kard-icon">💧</span>
+        <div class="kard-title">Detergen & Pewangi Premium</div>
+        <div class="kard-desc">Baju keluar bersih, wangi tahan lama, dan tidak merusak serat kain halus.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Layanan & Harga -->
+<section class="layanan">
+  <div class="section-inner">
+    <p class="section-label fade-up">Layanan & Harga</p>
+    <h2 class="section-title fade-up">Harga jelas,<br>tidak ada biaya <em style="color:var(--accent);font-style:italic;">tersembunyi</em></h2>
+
+    <div class="layanan-grid">
+      <div class="layanan-kard fade-up">
+        <div class="layanan-icon">⚖️</div>
+        <div class="layanan-name">Cuci Kiloan</div>
+        <div class="layanan-desc">Cuci tanpa setrika, cocok untuk pakaian sehari-hari dan sprei.</div>
+        <div class="layanan-price">Rp 6.000 <span>/ kg</span></div>
+        <div class="layanan-divider"></div>
+        <ul class="layanan-list">
+          <li>Minimum 2 kg</li>
+          <li>Detergen sudah termasuk</li>
+          <li>Antar jemput tersedia</li>
+        </ul>
+      </div>
+
+      <div class="layanan-kard featured fade-up" style="transition-delay:.1s">
+        <div class="featured-tag">⭐ PALING LARIS</div>
+        <div class="layanan-icon">👕</div>
+        <div class="layanan-name" style="color:var(--cream);">Cuci + Setrika</div>
+        <div class="layanan-desc">Lengkap dari cuci sampai setrika rapi, siap pakai langsung.</div>
+        <div class="layanan-price">Rp 8.000 <span>/ kg</span></div>
+        <div class="layanan-divider"></div>
+        <ul class="layanan-list">
+          <li>Dilipat rapi per item</li>
+          <li>Pewangi premium</li>
+          <li>Antar jemput gratis</li>
+        </ul>
+      </div>
+
+      <div class="layanan-kard fade-up" style="transition-delay:.2s">
+        <div class="layanan-icon">👗</div>
+        <div class="layanan-name">Cuci Satuan</div>
+        <div class="layanan-desc">Untuk item spesial: jaket, tas, sepatu, baju formal, atau karpet.</div>
+        <div class="layanan-price">Rp 15.000 <span>/ item</span></div>
+        <div class="layanan-divider"></div>
+        <ul class="layanan-list">
+          <li>Penanganan ekstra hati-hati</li>
+          <li>Cocok untuk bahan halus</li>
+          <li>Harga bervariasi per item</li>
+        </ul>
+      </div>
+    </div>
+
+    <div style="text-align:center;margin-top:32px;" class="fade-up">
+      <a href="https://wa.me/6281234567890?text=Halo%20Bu%20Sari%2C%20mau%20tanya%20harga%20laundry" class="btn-wa-main" style="display:inline-flex;" target="_blank">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.555 4.12 1.524 5.855L.057 23.857a.75.75 0 0 0 .922.937l6.185-1.62A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.693 9.693 0 0 1-4.953-1.357l-.355-.212-3.674.963.981-3.584-.232-.368A9.694 9.694 0 0 1 2.25 12c0-5.376 4.374-9.75 9.75-9.75S21.75 6.624 21.75 12 17.376 21.75 12 21.75z"/></svg>
+        Tanya Harga atau Order Sekarang
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Testimoni -->
+<section class="testimoni">
+  <div class="section-inner">
+    <p class="section-label fade-up">Kata Pelanggan Kami</p>
+    <h2 class="section-title fade-up">Mereka sudah <em style="color:var(--accent);font-style:italic;">percaya</em>,<br>giliran kamu</h2>
+
+    <div class="testi-grid">
+      <div class="testi-kard fade-up">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Laundry paling bersih di Klojen! Sudah 3 tahun langganan, hasilnya konsisten. Antar jemputnya juga tepat waktu, gak pernah telat."</p>
+        <div class="testi-footer">
+          <div class="testi-avatar">🙋‍♀️</div>
+          <div>
+            <div class="testi-name">Budi Raharjo</div>
+            <div class="testi-via">via Google Maps</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testi-kard fade-up" style="transition-delay:.1s">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Harga terjangkau, hasilnya memuaskan. Baju saya yang bahan halus pun dirawat dengan baik. Recommended banget buat yang di area Klojen!"</p>
+        <div class="testi-footer">
+          <div class="testi-avatar">🙋‍♀️</div>
+          <div>
+            <div class="testi-name">Siti Aminah</div>
+            <div class="testi-via">via Google Maps</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testi-kard fade-up" style="transition-delay:.2s">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Satu hari selesai, langsung bisa dipakai. Bu Sari orangnya ramah dan jujur soal kondisi pakaian. Sudah gak perlu nyari laundry lain."</p>
+        <div class="testi-footer">
+          <div class="testi-avatar">🙋‍♂️</div>
+          <div>
+            <div class="testi-name">Andri Kusuma</div>
+            <div class="testi-via">via Google Maps</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Lokasi -->
+<section class="lokasi">
+  <div class="section-inner">
+    <p class="section-label fade-up">Temukan Kami</p>
+    <h2 class="section-title fade-up">Lokasi & Jam <em style="color:var(--accent);font-style:italic;">Operasional</em></h2>
+
+    <div class="lokasi-grid">
+      <div class="maps-wrap fade-up">
+        <div class="maps-icon">📍</div>
+        <p style="font-weight:600;color:var(--brown);">Jl. Semeru No. 45, Klojen</p>
+        <p style="font-size:13px;">Malang, Jawa Timur</p>
+        <a href="https://maps.google.com" target="_blank" style="margin-top:12px;padding:8px 20px;background:var(--brown);color:white;border-radius:100px;text-decoration:none;font-size:13px;font-weight:600;">Buka di Maps →</a>
+      </div>
+
+      <div class="info-list fade-up" style="transition-delay:.15s">
+        <div class="info-item">
+          <div class="info-icon">📍</div>
+          <div>
+            <div class="info-label">Alamat</div>
+            <div class="info-val">Jl. Semeru No. 45, Klojen<br>Malang, Jawa Timur 65117</div>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <div class="info-icon">🕐</div>
+          <div>
+            <div class="info-label">Jam Buka</div>
+            <div class="jam-grid">
+              <div class="jam-row"><span class="hari">Senin–Jumat</span><span class="waktu open">07.00–20.00</span></div>
+              <div class="jam-row"><span class="hari">Sabtu</span><span class="waktu open">07.00–18.00</span></div>
+              <div class="jam-row"><span class="hari">Minggu</span><span class="waktu open">08.00–15.00</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <div class="info-icon">📞</div>
+          <div>
+            <div class="info-label">Kontak</div>
+            <div class="info-val">
+              <a href="tel:+6281234567890" style="color:var(--brown);text-decoration:none;font-weight:500;">0812-3456-7890</a><br>
+              <span style="font-size:13px;color:var(--text-muted);">WA / Telepon tersedia</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <div class="info-icon">🚗</div>
+          <div>
+            <div class="info-label">Area Antar Jemput</div>
+            <div class="info-val">Klojen, Lowokwaru, Blimbing<br><span style="font-size:13px;color:var(--text-muted);">Radius 2 km · Gratis</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Bottom -->
+<div class="cta-bottom">
+  <div class="cta-inner">
+    <h2 class="cta-title fade-up">Siap cucian kamu <em>bersih</em> hari ini?</h2>
+    <p class="cta-desc fade-up">Chat WA sekarang, kami respon dalam 5 menit. Jadwalkan antar jemput atau langsung bawa ke tempat kami.</p>
+    <a href="https://wa.me/6281234567890?text=Halo%20Bu%20Sari%2C%20saya%20mau%20order%20laundry%20sekarang" class="btn-wa-big fade-up" target="_blank">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.555 4.12 1.524 5.855L.057 23.857a.75.75 0 0 0 .922.937l6.185-1.62A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.693 9.693 0 0 1-4.953-1.357l-.355-.212-3.674.963.981-3.584-.232-.368A9.694 9.694 0 0 1 2.25 12c0-5.376 4.374-9.75 9.75-9.75S21.75 6.624 21.75 12 17.376 21.75 12 21.75z"/></svg>
+      Chat WhatsApp Sekarang
+    </a>
+    <p class="cta-note fade-up">Respon cepat · Tidak perlu daftar · Langsung order</p>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer>
+  <strong>Laundry Bersih Bu Sari</strong><br>
+  Jl. Semeru No. 45, Klojen, Malang · 0812-3456-7890<br>
+  <span style="font-size:11px;opacity:0.6;">© 2025 Laundry Bersih Bu Sari · Dibuat oleh jagoanmedia.com</span>
+</footer>
+
+<!-- Floating WA Button -->
+<a href="https://wa.me/6281234567890?text=Halo%20Bu%20Sari%2C%20saya%20mau%20order%20laundry" class="float-wa" target="_blank">
+  <div class="dot"></div>
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.555 4.12 1.524 5.855L.057 23.857a.75.75 0 0 0 .922.937l6.185-1.62A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.693 9.693 0 0 1-4.953-1.357l-.355-.212-3.674.963.981-3.584-.232-.368A9.694 9.694 0 0 1 2.25 12c0-5.376 4.374-9.75 9.75-9.75S21.75 6.624 21.75 12 17.376 21.75 12 21.75z"/></svg>
+  <span class="label">Order via WA</span>
+</a>
+
+<script>
+  // Fade up on scroll
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+
+  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+  // Nav scroll effect
+  const nav = document.querySelector('nav');
+  window.addEventListener('scroll', () => {
+    nav.style.boxShadow = window.scrollY > 20
+      ? '0 2px 20px rgba(61,43,31,0.08)'
+      : 'none';
+  });
+</script>
+</body>
+</html>
